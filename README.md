@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @SilasHelgesson
-- 👀 I’m interested in robotics / avaition and space technology
-- 🌱 I’m currently learning ROS
-- 💞️ I’m looking to collaborate on anhting
+- 👀 I’m interested in robotics / aviation and space technology
+- 🌱 I’m currently learning whatever the prof tells me to
+- 💞️ I’m looking to collaborate on anyhting
 - 📫 How to reach me you will know how
-- 😄 Pronouns: he/him but I don't mind they/them
+- 😄 Pronouns: he/him
 - ⚡ Fun fact: I love cats !!!
 
 <!---
