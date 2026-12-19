@@ -1,4 +1,4 @@
-Whatever is important to you is to me !
+Whatever is important to you, is to me !
 
 <!---
 SilasHelgesson/SilasHelgesson is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
